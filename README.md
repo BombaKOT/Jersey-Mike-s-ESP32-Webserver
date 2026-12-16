@@ -37,6 +37,7 @@ Sections:
       1. randomnerdtutorials.com/esp32-web-server-microsd-card/ - this is where I got the idea and base script from.
       2. www.w3schools.com - was very helpful in creating the code for the html page.
       3. www.jerseymikes.com - my project is based on this website.
+      4. github.com/BombaKOT/Jersey-Mike-s-Tickets - the directory for my Jersey Mike's webpage resources!
       
   # 2 Setup
     2.1 Materials
@@ -53,8 +54,9 @@ Sections:
     2.2 - Configuration
       My particular ESP32 is of NODEMCU-ESP32s (www.espboards.dev/esp32/nodemcu-32s), your pinout may differ depending on the model
 
+      ![alt text](./JerseyMikesServerDiagram.png "Diagram")
       
-  
+      
   # 3 Executing
   
   # 4 Final result
