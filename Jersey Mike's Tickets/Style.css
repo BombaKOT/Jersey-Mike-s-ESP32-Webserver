@@ -1,0 +1,600 @@
+@font-face {
+  font-family: 'Block Berthold BQ Regular';
+  src: url('/Fonts/BlockBertholdBQRegular.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/Fonts/InterVariableFont.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Passion';
+  src: url('/Fonts/PassionOne-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@keyframes jiggle {
+  0%, 100% {
+    scale: 1;
+  }
+  50% {
+    scale: 1.04;
+  }
+  
+}
+
+@keyframes rotation {
+    0%{
+        rotate: 0deg;
+    }
+    100%{
+        rotate: 360deg;
+    }
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+header {
+    width: 100%;
+    background-color: rgb(26 54 93/var(--tw-bg-opacity,1));
+    display: flex;
+    justify-content: space-between;
+}
+
+.jmLogo {
+    position: absolute;
+}
+
+.ASubAbove {
+    position: absolute;
+}
+
+.main_title {
+    align-self: center;
+    color: #ffff;
+    font-family: 'Block Berthold BQ Regular', sans-serif;
+}
+
+.madebyme {
+    color: #ffffff;
+    background-color: rgb(238 0 12 / var(--tw-bg-opacity, 1));
+    margin-top: 0;
+    border-radius: 0 0 0 9999px;
+    text-align: right;
+    font-family: 'Inter', sans-serif;
+}
+
+.Info {
+    display: flex;
+    overflow-clip-margin: 10%;
+    width: 100%;
+    z-index: -2;
+    background-image: url("./Sources/background.DO3I_5FQ.svg");
+    background-repeat: repeat;
+    background-size: 10%;
+}
+
+.InfoText {
+    font-family: 'Block Berthold BQ Regular', sans-serif;
+    z-index: 1;
+    width: 100%;
+    align-items: flex-end;
+    text-align: right;  
+}
+
+.main {
+    background-image: url("./Sources/background.DO3I_5FQ.svg");
+    background-repeat: repeat;
+    background-size: 10%;
+}
+
+.Note_Taking {
+    color: #ffff;
+    font-weight: 1000;
+    font-family: 'Passion', sans-serif;
+    background-color: rgb(28 36 43);
+    margin-top: 0;
+    border-radius: 0 0 0 9999px;
+    width: fit-content;
+    margin-left: auto;
+}
+
+.Note_Taking_Text {
+    font-family: 'Inter', sans-serif;
+    color: white;
+    background-color: rgb(18 54 97 / var(--tw-text-opacity, 1));
+    border-radius: 9999px 0 0 9999px;
+    width: fit-content;
+    margin-left: auto;
+}
+
+.Fingertips {
+    color: rgb(18 54 97 / var(--tw-text-opacity, 1));
+    font-weight: 1000;
+    font-family: 'Passion', sans-serif;
+    width: fit-content;
+    margin-left: auto;
+    margin-bottom: 0;
+    border-radius: 9999px 0 0 0;
+}
+
+.Notepad_Picture {
+    position: absolute;
+    z-index: -1;
+}
+
+.Subs_Pic {
+    rotate: -9deg;
+    animation: jiggle 2s linear 0s infinite;
+}
+
+.Chips_Pic {
+    rotate: 5deg;
+    animation: jiggle 2s linear 0s infinite;
+}
+
+.Order_Address {
+    display: flex; 
+    justify-content: space-between; 
+    gap: 10%; 
+    margin-top: 5%; 
+    padding-bottom: 5%;
+}
+
+.Rotating_Subs {
+    align-self:baseline;
+    animation: rotation 8s linear 0s infinite;
+}
+
+.The_Forms {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.The_Forms_Title {
+    text-align: center;
+    font-family: 'Block Berthold BQ Regular', sans-serif;
+    border-bottom: 2px solid gray;
+    color: #1F355E;
+}
+
+.Form_Select {
+    text-align: center;
+    font-weight: 600;
+    border: 2px solid #222;
+    border-radius: 8px;
+    background-color: white;
+    cursor: pointer;
+}
+
+.Form_Info {
+    height: fit-content;
+    box-sizing: border-box;
+    background-color: white;
+    border-radius: 1%;
+    box-shadow: 0 0.5% 1.5% rgba(0, 0, 0, 0.12);
+}
+
+.Form_Basic {
+    width: 100%;
+}
+
+.Drinks,
+.Desserts,
+.Chips {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.Subs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Form_Basic > div {
+    display: flex;
+    flex-direction: column;
+}
+
+.Form_Item {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 900;
+}
+
+.Form_Input {
+    box-sizing: border-box;
+    border: none;
+    border-bottom: 1px solid #000000;
+    background-color: #ffff;
+    text-align: center;
+    outline: none;
+    transition: 0.2s;
+}
+
+.Form_Input:focus {
+    border-color: #2474c6;
+    background-color: white;
+    box-shadow: 0 0 5px rgba(36, 116, 198, 0.3);
+}
+
+.Subs_Header_Identity {
+    display: flex;
+    flex-direction: column;
+}
+
+.Options {
+    display: flex;
+    flex-wrap: wrap;
+    align-self: flex-end;
+}
+
+.Subs_Header_Extra_Info {
+    justify-content: start;
+}
+
+.Subs select {
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+}
+
+.Subs_Header {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.Form_Section[hidden] {
+    display: none !important;
+}
+
+.Tall_Bars {
+    height: stretch;
+    border: 1px solid #000; 
+    margin: 0;
+}
+
+footer {
+    background-color: #1c242b;
+    width: 90%;
+    color: #ffff;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+
+    p{
+        margin: 0;
+    }
+    h1 {
+        margin: 0;
+    }
+
+}
+
+/*
+    Above is the default rules that should be applied across all devices
+    Bellow is specific values for wide screened and phones (padding,
+    widths, etc)
+*/
+
+@media only screen and (min-width: 800px) {
+    
+    header {
+        height: 20%;
+    }
+    
+    .jmLogo {
+        width: 10%;
+        margin-left: 5.5%;
+        margin-top: 0.7%;
+    }
+    
+    .ASubAbove {
+        width: 70%;
+        margin-left: 40%;
+        margin-top: 6%;
+    }
+    
+    .main_title {
+        margin-left: 20.5%;
+        margin-top: 0.75%;
+        margin-bottom: 0.75%;
+        font-size: 300%;
+    }
+    
+    .madebyme {
+        padding: 0.3% 0.5% 0 2%;
+        height: 0.3%;
+        font-size: 150%;
+    }
+    
+    .Note_Taking {
+        font-size: 250%;
+        padding-left: 2%;
+    }
+    
+    .Note_Taking_Text {
+        font-size: 157.5%;
+        padding: 1% 1% 1% 1.5%;
+        margin: 7.5% 0 7.5% auto;
+    }
+    
+    .Fingertips {
+        font-size: 250%;
+        padding: 1% 1% 25% 2%;
+    }
+    
+    .Subs_Pic {
+        width: 25%;
+        transform: translateY(10%);
+        margin: 5% 0 0 11%;
+    }
+    
+    .Chips_Pic {
+        transform: translateY(-5%);
+        width: 43%;
+        margin: 9% 0 0 10%;
+    }
+    
+    .Rotating_Subs {
+        width: 70%;
+        margin-left: -9%;
+    }
+    
+    .The_Forms {
+        padding-bottom: 4.5%;
+    }
+    
+    .The_Forms_Title {
+        width: 25%;
+        margin: 2% 0;
+        padding: 2% 0 1.5% 0;
+        font-size: 350%;
+    }
+    
+    .Form_Select {
+        width: 25%;
+        padding: 1%;
+        margin-bottom: 3%;
+        font-size: 120%;
+    }
+
+    .Subs_Header {
+        gap: 25%;
+    }
+    
+    .Form_Info {
+        width: 60%;
+        padding: 3%;
+    }
+    
+    .Form_Basic {
+        width: 100%;
+    }
+    
+    .Subs {
+        gap: 2%;
+    }
+    
+    .Form_Basic > div {
+        gap: 1%;
+    }
+    
+    .Form_Item {
+        gap: 3%;
+        margin-bottom: 8%;
+        font-size: 85%;
+    }
+    
+    .Form_Input {
+        width: 35%;
+        padding: 5% 3%;
+        font-size: 90%;
+    }
+      
+    .Subs_Header_Identity {
+        width: 30%;
+    }
+    
+    .Options {
+        gap: 3%;
+        width: 60%;
+    }
+    
+    .Subs select {
+        padding: 5%;
+        margin-bottom: 8%;
+    }
+       
+    footer {
+        height: 25%;
+        padding: 5%;
+        gap: 10%;
+    
+        img {
+            width: 20%;
+        }
+    }
+
+    .Order_Address { 
+        width: 48%;
+    }
+
+}
+
+@media only screen and (max-width: 800px) {
+    
+    header {
+        height: 15%;
+    }
+    
+    .jmLogo {
+        width: 17%;
+        margin-left: 3%;
+        align-self: center;
+        rotate: 8deg;
+    }
+    
+    .ASubAbove {
+        width: 70%;
+        margin-left: 40%;
+        margin-top: 10%;
+    }
+    
+    .main_title {
+        margin-left: 23.5%;
+        margin-top: 0.75%;
+        margin-bottom: 0.75%;
+        font-size: 150%;
+    }
+    
+    .madebyme {
+        padding: 0.3% 0.5% 0 2%;
+        height: 0.3%;
+        font-size: 90%;
+    }
+    
+    .Note_Taking {
+        font-size: 100%;
+        padding-left: 3%;
+    }
+    
+    .Note_Taking_Text {
+        font-size: 65.5%;
+        padding: 1% 1% 1% 1.5%;
+        margin: 7.5% 0 7.5% auto;
+    }
+    
+    .Fingertips {
+        font-size: 100%;
+        padding: 1% 1% 25% 2%;
+    }
+    
+    .Subs_Pic {
+        width: 30%;
+        margin: 23% 0 0 5%;
+    }
+    
+    .Chips_Pic {
+        margin-top: 28%;
+        width: 48%;
+        margin-left: 10%;
+    }
+    
+    .Rotating_Subs {
+        width: 70%;
+        margin-left: -9%;
+        margin-top: 18%;
+    }
+    
+    .The_Forms {
+        padding-bottom: 4.5%;
+    }
+    
+    .The_Forms_Title {
+        width: 40%;
+        padding: 2% 0 1.5% 0;
+        margin: 16% 0 2% 0;
+        font-size: 200%;
+    }
+    
+    .Form_Select {
+        width: 40%;
+        padding: 1%;
+        margin-bottom: 3%;
+        font-size: 120%;
+    }
+    
+    .Form_Info {
+        width: 90%;
+        padding: 3%;
+    }
+    
+    .Form_Basic {
+        width: 100%;
+        justify-content: space-between;
+        gap: 2%;
+    }
+    
+    .Subs {
+        gap: 2%;
+    }
+    
+    .Form_Basic > div {
+        gap: 1%;
+    }
+    
+    .Form_Item {
+        gap: 3%;
+        margin-bottom: 8%;
+        font-size: 85%;
+    }
+    
+    .Form_Input {
+        width: 35%;
+        padding: 5% 3%;
+        font-size: 90%;
+    }
+      
+    .Subs_Header {
+        gap: 25%;
+    }
+
+    .Subs_Header_Identity {
+        width: 30%;
+    }
+    
+    .Options {
+        gap: 3%;
+        width: 60%;
+    }
+    
+    .Subs select {
+        padding: 5%;
+        margin-bottom: 8%;
+    }
+       
+    footer {
+        height: 25%;
+        padding: 5%;
+        gap: 10%;
+    
+        img {
+            width: 20%;
+        }
+
+        p {
+            font-size: 10%;
+        }
+    }
+
+    .Order_Address { 
+        width: 90%;
+    }
+
+}
+
