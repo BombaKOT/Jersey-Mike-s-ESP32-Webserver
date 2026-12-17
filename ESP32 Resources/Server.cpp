@@ -97,10 +97,12 @@ void setup() {
   server.serveStatic("/", SD, "/");
 
   Set_Pin_Active(BAD_PIN);
-  delay(1000);
+  delay(200);
   Set_Pin_Active(MAYBE_PIN);
-  delay(1000);
+  delay(200);
   Set_Pin_Active(GOOD_PIN);
+  delay(200)
+  Set_Pin_Active(MAYBE_PIN);
 
   server.begin();
 }
