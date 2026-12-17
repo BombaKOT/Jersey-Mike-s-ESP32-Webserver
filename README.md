@@ -61,8 +61,8 @@
     
       My particular ESP32 is of NODEMCU-ESP32s (www.espboards.dev/esp32/nodemcu-32s), your pinout may differ depending on the model
 
-      ![ESP32 Views](<README Sources/ESP32Views.png>)
-      ![Diagram](./README%20Sources/Diagram.png)
+![ESP32 Views](./README%20Sources/ESP32Views.png)
+![Diagram](./README%20Sources/Diagram.png)
 
       Use a microcontroller programming platform, such as Arduino, for uploading the C++ code found in the ESP32 Resources folder. I have also
       provided an already made sketch for Arduino in the same folder. IMPORTANT: before uploading the code, make sure to change the 
@@ -93,7 +93,8 @@
         At the start of the program, the maybe pin should be highlighted by default. If it isn't it may reveal an incomplete circuit or power
         issue. If all the lights are working though, the blinking branch should look something like this:
 
-        ![Troubleshooting Branch](./README%20Sources/TroubleshootingBranch.png)
+        
+  ![Troubleshooting Branch](./README%20Sources/TroubleshootingBranches.png)
 
         Case 1 - the SD card fails to boot and the ESP32 is having trouble connecting to the wifi. 
         Case 2 - the SD card fails to boot, connect to wifi, and fails to start the DNS. 
@@ -144,7 +145,7 @@
       not), I would still consider this a success because I learned how an ESP32 works, configured circuits, and applied my web design skills to
       something that actually matters in my life. 
 
-      ![In the Store](./README%20Sources/InTheStore.png)
+![In the Store](./README%20Sources/InTheStore.png)
 
       The boss also said they should show it to the corporate guy who comes by once in a while, so I am interested in which direction that will go. 
       But for now, this project has set out what it was meant to achieve, and I hope this inspires other fast-food employees to experiment and 
