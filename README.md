@@ -16,7 +16,7 @@
 
 
 
-  ## 1 Intro
+  ## 1 - Intro
   
     1.1 - Why
     
@@ -43,7 +43,7 @@
       3. www.jerseymikes.com - my project is based on this website.
       4. github.com/BombaKOT/Jersey-Mike-s-Tickets - the directory for my Jersey Mike's webpage resources!
       
-  ## 2 Setup
+  ## 2 - Setup
   
     2.1 Materials
     
@@ -71,7 +71,7 @@
       Prior to adding the SD card, make sure the card is formatted FAT32. Afterward, download the webpage files found in the Jersey Mike's 
       Tickets folder and insert it into the card reader. 
       
-  ## 3 Executing
+  ## 3 - Executing
   
     3.1 - Running
     
@@ -135,7 +135,7 @@
           ESP32 - If the board isn't doing anything, do the same thing as trouble shooting the SD Card and read the serial monitor messages.
                   It may reveal an issue with configuring the SD card, wifi, or DNS, or a deeper issue with the board.
 
-  # 4 Final result
+  # 4 - Final result
   
     4.1 - Conclusion
 
