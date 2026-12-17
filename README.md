@@ -54,10 +54,53 @@ Sections:
     2.2 - Configuration
       My particular ESP32 is of NODEMCU-ESP32s (www.espboards.dev/esp32/nodemcu-32s), your pinout may differ depending on the model
 
-      ![alt text](./JerseyMikesServerDiagram.png "Diagram")
+      ![alt text](https://github.com/BombaKOT/Jersey-Mike-s-ESP32-Webserver/Diagram.png "Diagram")
+
+      Use a microcontroller programming platform, such as Arduino for uploading the C++ code found in the ESP32 Resources folder. I have also
+      provided an already made sketch for Arduino in the same folder. IMPORTANT: before uploading the code, make sure to change the 
+      network credentials at the top of the script to your wifi's name and password so the ESP32 can join.
       
+      Prior to adding the SD card, make sure the card is formatted FAT32. After, download the webpage files found in the Jersey Mike's 
+      Tickets folder, and insert it into the card reader. 
       
   # 3 Executing
+    3.1 - Running
+      After completing setup, you should be able to run the ESP32 by plugging it into a power source.
+
+      It may take a minute, but if the credentials are correct the ESP32 should be able to join the network, and register its DNS so that you 
+      can search up the designated address. After a series of light blinks, the board should calm to a single light designated as "MAYBE." 
+      Searching up the address (in my case http://fancytickets.local) should change the board's light to green as an indicator beside 
+      the page loading on your device. 
+
+    3.2 - Troubleshooting
+
+      3.1 - HARDWARE ISSUES
+
+        In this build, the hardware may show some signs of inactivity.
+
+          LIGHTS - If the lights are not working, then it may indicate that they are either burned out or the circuit is incomplete. Swap them
+                   out and see what happens. If they continue acting this way, check your circuit configuration
+
+          SD CARD - If the card is the only component that doesn't seem to be working, use a serial monitor or similar to troubleshoot the 
+                    exact problem using the error messages from the board. The most common problems would be card not being attached, 
+                    card being improperly formatted, or the card reader having an issue such as improper power or faulty soldering. 
+
+          ESP32 - If the board isn't doing anything, do the same thing as trouble shooting the SD Card and read the serial monitor messages.
+                  It may reveal an issue such as being stuck trying to connect to wifi (incorrect network credentials), DNS failing for whatever
+                  reason, SD Card issue, or something like a pin configuration issue.
+
+      3.2 - SOFTWARE ISSUES
+
+          If you aren't modifying the code, then the lights might help you as the blink codes can reveal the issue at hand.
+
+          G - Good pin; M - Maybe pin; B - Bad pin
+
+            At the start of the program, the maybe pin should be highlighted by default. If it isn't it may reveal an incomplete circuit or power
+            issue
+
+            
+
+      
   
   # 4 Final result
   
