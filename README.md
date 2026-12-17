@@ -77,6 +77,17 @@
     
       After completing setup, you should be able to run the ESP32 by plugging it into a power source.
 
+     How it works: 
+      1. The ESP32 powers on and initializes the lights as an indicator.
+      2. It tries to mount and confirm the SD card that had been inserted.
+      3. It tries to connect to the wifi with the given credentials.
+      4. It tried to launch its MDNS and register a domain name with the router.
+      5. It sets its response to a http request to be sending the Index.html.
+      6. After the final set of lights, if a user searches up the address,
+         http://fancytickets.local, the ESP32 will send out the Index.html file,
+         along with the rest of the page resources as your phone translates the 
+         links imbedded throughout the code
+
       It may take a minute, but if the credentials are correct, the ESP32 should be able to join the network and register its DNS so that you 
       can look up the designated address. After a series of light blinks, the board should calm to a single light designated as "MAYBE." 
       Searching up the address (in my case http://fancytickets.local) should change the board's light to green as an indicator beside 
