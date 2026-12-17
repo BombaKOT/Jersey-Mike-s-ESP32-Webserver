@@ -145,7 +145,7 @@
       not), I would still consider this a success because I learned how an ESP32 works, configured circuits, and applied my web design skills to
       something that actually matters in my life. 
 
-![In the Store](./README%20Sources/InTheStore.png)
+![In the Store](./README%20Sources/InTheStore.jpg)
 
       The boss also said they should show it to the corporate guy who comes by once in a while, so I am interested in which direction that will go. 
       But for now, this project has set out what it was meant to achieve, and I hope this inspires other fast-food employees to experiment and 
