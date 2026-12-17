@@ -1,21 +1,31 @@
 # Jersey-Mike-s-ESP32-Webserver
+
 Sections:
-  # 1 - Intro
-  1.1 - Why
-  1.2 - Sources 
-  # 2 - Setup
-  2.1 - Materials
-  2.2 Configuration
-  # 3 - Executing
-  3.1 - Running
-  3.2 - Troubleshooting
-  # 4 - Final result
-  4.1 - Conclusion
-  4.2 - Editing
+
+  ## 1 - Intro
+  * 1.1 - Why
+  * 1.2 - Sources
+  
+  ## 2 - Setup
+  * 2.1 - Materials
+  * 2.2 - Configuration 
+  
+  ## 3 - Executing
+  * 3.1 - Running
+  * 3.2 - Troubleshooting
+    * 3.21 - Software issues
+    * 3.22 - hardware issues
+  
+  ## 4 - Final result
+  * 4.1 - Conclusion
+  * 4.2 - Editing
 
 
-  # 1 Intro
+
+  ## 1 Intro
+  
     1.1 - Why
+    
         At my Jersey Mike's location, we have two types of tickets: subs & chips. The sub tickets are used for sandwich orders, such as calls or 
         hot subs, and the chip tickets are used to restock the chips rack upfront. 
 
@@ -39,8 +49,10 @@ Sections:
       3. www.jerseymikes.com - my project is based on this website.
       4. github.com/BombaKOT/Jersey-Mike-s-Tickets - the directory for my Jersey Mike's webpage resources!
       
-  # 2 Setup
+  ## 2 Setup
+  
     2.1 Materials
+    
       For this project, you will need the following materials:
         * An ESP32 
         * Breadboard
@@ -52,6 +64,7 @@ Sections:
 
         You can find these products on online shopping platforms like Amazon, or how RNT suggested go on AliExpress.
     2.2 - Configuration
+    
       My particular ESP32 is of NODEMCU-ESP32s (www.espboards.dev/esp32/nodemcu-32s), your pinout may differ depending on the model
 
       ![alt text](https://github.com/BombaKOT/Jersey-Mike-s-ESP32-Webserver/blob/main/Diagram.png "Diagram")
@@ -63,8 +76,10 @@ Sections:
       Prior to adding the SD card, make sure the card is formatted FAT32. After, download the webpage files found in the Jersey Mike's 
       Tickets folder, and insert it into the card reader. 
       
-  # 3 Executing
+  ## 3 Executing
+  
     3.1 - Running
+    
       After completing setup, you should be able to run the ESP32 by plugging it into a power source.
 
       It may take a minute, but if the credentials are correct the ESP32 should be able to join the network, and register its DNS so that you 
@@ -126,5 +141,6 @@ Sections:
                   devices or turning on safe browsing.   
   
   # 4 Final result
+  
     4.1 - Conclusion
       
