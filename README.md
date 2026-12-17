@@ -54,7 +54,7 @@ Sections:
     2.2 - Configuration
       My particular ESP32 is of NODEMCU-ESP32s (www.espboards.dev/esp32/nodemcu-32s), your pinout may differ depending on the model
 
-      ![alt text](https://github.com/BombaKOT/Jersey-Mike-s-ESP32-Webserver/Diagram.png "Diagram")
+      ![alt text](https://github.com/BombaKOT/Jersey-Mike-s-ESP32-Webserver/blob/main/Diagram.png "Diagram")
 
       Use a microcontroller programming platform, such as Arduino for uploading the C++ code found in the ESP32 Resources folder. I have also
       provided an already made sketch for Arduino in the same folder. IMPORTANT: before uploading the code, make sure to change the 
@@ -74,33 +74,57 @@ Sections:
 
     3.2 - Troubleshooting
 
-      3.1 - HARDWARE ISSUES
+      If you aren't modifying the code, then the lights might help you as the blink codes can reveal the issue at hand.
+
+      G - Good pin 
+      M - Maybe pin
+      B - Bad pin;
+
+        At the start of the program, the maybe pin should be highlighted by default. If it isn't it may reveal an incomplete circuit or power
+        issue. If all the lights are working though, the blinking branch should look something like this:
+
+        ![alt text](https://github.com/BombaKOT/Jersey-Mike-s-ESP32-Webserver/TroubleshootingBranch.png "Diagram")
+
+        Case 1 - the SD card fails to boot and the esp32 is having trouble connecting to the wifi. 
+        Case 2 - the SD card fails to boot, connect to wifi, and fails to start the DNS. 
+        Case 3 - the SD card fails to boot, but everything else goes through.
+        Case 4 - the SD card boots, but there is trouble connecting to the wifi.
+        Case 5 - The SD card boots, connects to the wifi, but fails to start the DNS.
+        Case 6 - Everything successfully goes through.
+
+      3.21 - HARDWARE ISSUES
 
         In this build, the hardware may show some signs of inactivity.
 
           LIGHTS - If the lights are not working, then it may indicate that they are either burned out or the circuit is incomplete. Swap them
-                   out and see what happens. If they continue acting this way, check your circuit configuration
+                   out and see what happens. If they continue acting this way, check your circuit configuration.
 
           SD CARD - If the card is the only component that doesn't seem to be working, use a serial monitor or similar to troubleshoot the 
                     exact problem using the error messages from the board. The most common problems would be card not being attached, 
                     card being improperly formatted, or the card reader having an issue such as improper power or faulty soldering. 
 
           ESP32 - If the board isn't doing anything, do the same thing as trouble shooting the SD Card and read the serial monitor messages.
-                  It may reveal an issue such as being stuck trying to connect to wifi (incorrect network credentials), DNS failing for whatever
-                  reason, SD Card issue, or something like a pin configuration issue.
+                  It may reveal an issue with configuring the SD card, wifi, or DNS, or a deeper issue with the board.
 
-      3.2 - SOFTWARE ISSUES
+      3.22 - SOFTWARE ISSUES
 
-          If you aren't modifying the code, then the lights might help you as the blink codes can reveal the issue at hand.
+          If the hardware is functioning properly, the board may display issues with the code itself. 
 
-          G - Good pin; M - Maybe pin; B - Bad pin
+            SD Card - the SD card may be flagged for either being unable to mount or an improper card attachment. This may result from the card
+                      being improperly formatted, or causing an issue to the reader by being unable to be read. Double check the formatting,
+                      then the overall functionality of the card, and if the issue isn't apparent afterwards move onto the physical inspection.
 
-            At the start of the program, the maybe pin should be highlighted by default. If it isn't it may reveal an incomplete circuit or power
-            issue
+            Wifi - the board may be unable to connect to the wifi for a plethora of reasons. The most common reasons are going to be credentials
+                    being incorrect, the wifi source being unresponsive to the connection/rejecting it, the ESP32 wifi unable to start up properly,
+                    or a deeper network configuration issue. Check the credentials, network responsiveness, and use a network analyzer like 
+                    Wireshark to troubleshoot the network. 
 
-            
-
-      
+            DNS - the board may be unable to initialize the DNS either from the network rejecting the request (eg. the address already exists),
+                  or the board itself might have an issue with its own DNS. I would test this multiple times, and if the issue persists I would 
+                  try to reach the server directly by requesting to the ESP32's ip directly (http://your_ip). Aside from a network configuration
+                  issue, this also may result from your browser settings, such as disabling the setting that allows google to discover network
+                  devices or turning on safe browsing.   
   
   # 4 Final result
-  
+    4.1 - Conclusion
+      
