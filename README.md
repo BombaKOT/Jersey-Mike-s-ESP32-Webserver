@@ -1,7 +1,5 @@
 # Jersey-Mike-s-ESP32-Webserver
 
-Sections:
-
   ## 1 - Intro
   * 1.1 - Why
   * 1.2 - Sources
