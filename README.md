@@ -5,20 +5,16 @@ Sections:
   ## 1 - Intro
   * 1.1 - Why
   * 1.2 - Sources
-  
   ## 2 - Setup
   * 2.1 - Materials
   * 2.2 - Configuration 
-  
   ## 3 - Executing
   * 3.1 - Running
   * 3.2 - Troubleshooting
     * 3.21 - Software issues
     * 3.22 - hardware issues
-  
   ## 4 - Final result
   * 4.1 - Conclusion
-  * 4.2 - Editing
 
 
 
@@ -29,15 +25,15 @@ Sections:
         At my Jersey Mike's location, we have two types of tickets: subs & chips. The sub tickets are used for sandwich orders, such as calls or 
         hot subs, and the chip tickets are used to restock the chips rack upfront. 
 
-        The problem is that those are the only two types of tickets, un-accounting for restocking the soda fridge and deserts up front. Whenever we do
-        have to restock the two, we use the backs of subs tickets, making it take longer. To add to this, our chips tickets are also outdated,
+        The problem is that those are the only two types of tickets, not accounting for restocking the soda fridge and desserts up front. Whenever we
+        do have to restock the two, we use the backs of subs tickets, making it take longer. To add to this, our chip tickets are also outdated,
         requiring us to do the same for non-listed chips. 
         
         So, as someone with an abundance of spare parts, why not upgrade my Jersey Mike's to improve mine and other coworker's efficiency? This 
         project is aimed at making an accessible "online notepad" for my store that is entirely local and easily modifiable. 
 
         Benefits:
-          * Accessability
+          * Accessibility
           * Improved efficiency
           * Improved organization 
           * Easy modification
@@ -67,14 +63,15 @@ Sections:
     
       My particular ESP32 is of NODEMCU-ESP32s (www.espboards.dev/esp32/nodemcu-32s), your pinout may differ depending on the model
 
-      ![alt text](https://github.com/BombaKOT/Jersey-Mike-s-ESP32-Webserver/blob/main/Diagram.png "Diagram")
+      ![alt text](README%20Sources/ESP32Views.png "Views")
+      ![alt text](README%20Sources/Diagram.png "Diagram")
 
-      Use a microcontroller programming platform, such as Arduino for uploading the C++ code found in the ESP32 Resources folder. I have also
+      Use a microcontroller programming platform, such as Arduino, for uploading the C++ code found in the ESP32 Resources folder. I have also
       provided an already made sketch for Arduino in the same folder. IMPORTANT: before uploading the code, make sure to change the 
-      network credentials at the top of the script to your wifi's name and password so the ESP32 can join.
+      network credentials at the top of the script to your wifis name and password so the ESP32 can join.
       
-      Prior to adding the SD card, make sure the card is formatted FAT32. After, download the webpage files found in the Jersey Mike's 
-      Tickets folder, and insert it into the card reader. 
+      Prior to adding the SD card, make sure the card is formatted FAT32. Afterward, download the webpage files found in the Jersey Mike's 
+      Tickets folder and insert it into the card reader. 
       
   ## 3 Executing
   
@@ -82,8 +79,8 @@ Sections:
     
       After completing setup, you should be able to run the ESP32 by plugging it into a power source.
 
-      It may take a minute, but if the credentials are correct the ESP32 should be able to join the network, and register its DNS so that you 
-      can search up the designated address. After a series of light blinks, the board should calm to a single light designated as "MAYBE." 
+      It may take a minute, but if the credentials are correct, the ESP32 should be able to join the network and register its DNS so that you 
+      can look up the designated address. After a series of light blinks, the board should calm to a single light designated as "MAYBE." 
       Searching up the address (in my case http://fancytickets.local) should change the board's light to green as an indicator beside 
       the page loading on your device. 
 
@@ -98,16 +95,35 @@ Sections:
         At the start of the program, the maybe pin should be highlighted by default. If it isn't it may reveal an incomplete circuit or power
         issue. If all the lights are working though, the blinking branch should look something like this:
 
-        ![alt text](https://github.com/BombaKOT/Jersey-Mike-s-ESP32-Webserver/TroubleshootingBranch.png "Diagram")
+        ![alt text](README%20Sources/TroubleshootingBranch.png "Branches")
 
-        Case 1 - the SD card fails to boot and the esp32 is having trouble connecting to the wifi. 
+        Case 1 - the SD card fails to boot and the ESP32 is having trouble connecting to the wifi. 
         Case 2 - the SD card fails to boot, connect to wifi, and fails to start the DNS. 
         Case 3 - the SD card fails to boot, but everything else goes through.
         Case 4 - the SD card boots, but there is trouble connecting to the wifi.
         Case 5 - The SD card boots, connects to the wifi, but fails to start the DNS.
         Case 6 - Everything successfully goes through.
+        
+      3.21 - SOFTWARE ISSUES
 
-      3.21 - HARDWARE ISSUES
+          If the hardware is functioning properly, the board may display issues with the code itself. 
+
+            SD Card - the SD card may be flagged for either being unable to mount or improper card attachment. This may result from the card
+                      being improperly formatted, or causing an issue to the reader by being unable to be read. Double check the formatting,
+                      then the overall functionality of the card, and if the issue isn't apparent afterwards, move on to the physical inspection.
+
+            Wifi - the board may be unable to connect to the wifi for a plethora of reasons. The most common reasons are going to be credentials
+                    being incorrect, the wifi source being unresponsive to the connection/rejecting it, the ESP32 wifi unable to start up properly,
+                    or a deeper network configuration issue. Check the credentials and network responsiveness, and use a network analyzer like 
+                    Wireshark to troubleshoot the network. 
+
+            DNS - the board may be unable to initialize the DNS either because the network is rejecting the request (eg., the address already exists),
+                  or the board itself might have an issue with its own DNS. I would test this multiple times, and if the issue persists, I would 
+                  try to reach the server directly by requesting the ESP32's ip directly (http://your_ip). Aside from a network configuration
+                  issue, this also may result from your browser settings, such as disabling the setting that allows google to discover network
+                  devices or turning on safe browsing.   
+
+      3.22 - HARDWARE ISSUES
 
         In this build, the hardware may show some signs of inactivity.
 
@@ -121,26 +137,20 @@ Sections:
           ESP32 - If the board isn't doing anything, do the same thing as trouble shooting the SD Card and read the serial monitor messages.
                   It may reveal an issue with configuring the SD card, wifi, or DNS, or a deeper issue with the board.
 
-      3.22 - SOFTWARE ISSUES
-
-          If the hardware is functioning properly, the board may display issues with the code itself. 
-
-            SD Card - the SD card may be flagged for either being unable to mount or an improper card attachment. This may result from the card
-                      being improperly formatted, or causing an issue to the reader by being unable to be read. Double check the formatting,
-                      then the overall functionality of the card, and if the issue isn't apparent afterwards move onto the physical inspection.
-
-            Wifi - the board may be unable to connect to the wifi for a plethora of reasons. The most common reasons are going to be credentials
-                    being incorrect, the wifi source being unresponsive to the connection/rejecting it, the ESP32 wifi unable to start up properly,
-                    or a deeper network configuration issue. Check the credentials, network responsiveness, and use a network analyzer like 
-                    Wireshark to troubleshoot the network. 
-
-            DNS - the board may be unable to initialize the DNS either from the network rejecting the request (eg. the address already exists),
-                  or the board itself might have an issue with its own DNS. I would test this multiple times, and if the issue persists I would 
-                  try to reach the server directly by requesting to the ESP32's ip directly (http://your_ip). Aside from a network configuration
-                  issue, this also may result from your browser settings, such as disabling the setting that allows google to discover network
-                  devices or turning on safe browsing.   
-  
   # 4 Final result
   
     4.1 - Conclusion
+
+      I successfully got this running in the store, and the owner actually took an interest in the project! After testing it for a week, I found that
+      the page helped accelerate the stocking process by about 5-10 minutes depending on the task! Even if I am the only one using this (thankfully
+      not), I would still consider this a success because I learned how an ESP32 works, configured circuits, and applied my web design skills to
+      something that actually matters in my life. 
+
+      ![alt text](README%20Sources/InTheStore.png "InTheStore")
+
+      The boss also said they should show it to the corporate guy who comes by once in a while, so I am interested in which direction that will go. 
+      But for now, this project has set out what it was meant to achieve, and I hope this inspires other fast-food employees to experiment and 
+      innovate as I have!
+
+      
       
