@@ -61,7 +61,7 @@
     
       My particular ESP32 is of NODEMCU-ESP32s (www.espboards.dev/esp32/nodemcu-32s), your pinout may differ depending on the model
 
-      ![ESP32 Views](./README%20Sources/ESP32Views.png)
+      ![ESP32 Views](<README Sources/ESP32Views.png>)
       ![Diagram](./README%20Sources/Diagram.png)
 
       Use a microcontroller programming platform, such as Arduino, for uploading the C++ code found in the ESP32 Resources folder. I have also
