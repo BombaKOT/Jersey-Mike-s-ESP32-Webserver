@@ -82,6 +82,8 @@
       Searching up the address (in my case http://fancytickets.local) should change the board's light to green as an indicator beside 
       the page loading on your device. 
 
+![Desktop view](./README%20Sources/ComputerWebpageView.gif)
+
     3.2 - Troubleshooting
 
       If you aren't modifying the code, then the lights might help you as the blink codes can reveal the issue at hand.
