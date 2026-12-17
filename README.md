@@ -82,7 +82,7 @@
       Searching up the address (in my case http://fancytickets.local) should change the board's light to green as an indicator beside 
       the page loading on your device. 
 
-<video src="./README%20Sources/ComputerWebpageViews.mp4"></video>
+https://github.com/user-attachments/assets/3c127bc0-f83a-4e3e-8f37-379ceb960f3b
 
     3.2 - Troubleshooting
 
