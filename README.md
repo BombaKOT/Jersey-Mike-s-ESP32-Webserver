@@ -153,16 +153,11 @@ https://github.com/user-attachments/assets/83a82e29-bcdc-4be0-bf43-2be07732d697
   
     4.1 - Conclusion
 
-      I successfully got this running in the store, and the owner actually took an interest in the project! After testing it for a week, I found that
-      the page helped accelerate the stocking process by about 5-10 minutes depending on the task! Even if I am the only one using this (thankfully
-      not), I would still consider this a success because I learned how an ESP32 works, configured circuits, and applied my web design skills to
-      something that actually matters in my life. 
+      I successfully got this running in the store, and the owner actually took an interest in the project! After testing it a handful of times, I found that the page helped accelerate the stocking process by about 5-10 minutes depending on the task! My coworkers have shown interest in it as well, and I'd consider it a success overall.
 
 ![In the Store](./README%20Sources/InTheStore.jpg)
 
-      The boss also said they should show it to the corporate guy who comes by once in a while, so I am interested in which direction that will go. 
-      But for now, this project has set out what it was meant to achieve, and I hope this inspires other fast-food employees to experiment and 
-      innovate as I have!
+      Even though it worked, my boss had said they're not allowed to run it in the store because of corporate check ins, and my manager had said that they'd fire me if I brought it back. Even though that hurt a bit, I understand the place they're coming from, and even though I cannot run the server I can still just save the files to my phone. I've learned a a lot about how the ESP32 functions, and also got to reimburse my web-design skills, which is a success enough for me.
 
       
       
