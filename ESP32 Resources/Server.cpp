@@ -1,5 +1,3 @@
-#include <Arduino.h>
-
 #define GOOD_PIN 12
 #define MAYBE_PIN 27
 #define BAD_PIN 25
